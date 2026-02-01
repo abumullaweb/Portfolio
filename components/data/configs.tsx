@@ -1,2 +1,2 @@
-export const domainUrl = "http://localhost:3000" // TODO: website domain url
+export const domainUrl = "https://abubakarmulla.netlify.app"
 export const ogImage = "/og.png"
